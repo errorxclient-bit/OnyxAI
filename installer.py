@@ -59,7 +59,7 @@ VERSION_TEXT = "v4.0"
 
 # ==== GitHub-источник ====
 # Замени на свой реальный репозиторий: "ник/имя_репо"
-GITHUB_REPO = "ВАШ_НИК/OnyxAI"
+GITHUB_REPO = "errorxclient-bit/OnyxAI"
 GITHUB_LATEST_API = f"https://api.github.com/repos/{GITHUB_REPO}/releases/latest"
 
 BLACK = "#000000"
